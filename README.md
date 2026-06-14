@@ -1,4 +1,4 @@
-# Production CI/CD Fullstack Platform
+﻿# Production CI/CD Fullstack Platform
 
 A production-style DevOps portfolio project showing how I package, validate, deploy, and monitor a fullstack application. The stack uses a Flask API, static frontend served by Nginx, PostgreSQL, Redis, Docker Compose, GitHub Actions, Prometheus, and Grafana.
 
@@ -26,7 +26,6 @@ flowchart LR
 ## Quick start
 
 ```bash
-cp .env.example .env
 docker compose up --build
 ```
 
@@ -41,3 +40,4 @@ Open:
 ## Recruiter note
 
 This project is intentionally small, but the delivery practices are the point: repeatable builds, health checks, observability, deployment documentation, and rollback thinking.
+
