@@ -1,0 +1,10 @@
+groups:
+  - name: api-health
+    rules:
+      - alert: ApiTargetDown
+        expr: up{job="production-cicd-api"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: API target is down
